@@ -1,323 +1,395 @@
-# Software Engineering Learning Guide Curriculum
+# PHASE 1 — FOUNDATIONS
 
-## **Overview**
+## Week 1 — How Computers Think
 
-This curriculum is designed for teens (13-18) to understand software engineering fundamentals **before** committing to a specific language.
+*(Merged Week 1–4)*
 
----
+### Topics
 
-## **Phase 1: Foundations (Weeks 1-4)**
-### *"How Computers Think"*
+* What is a computer?
+* CPU, RAM, Storage
+* Binary numbers
+* Programming basics
+* Algorithms
+* Logic & problem solving
+* Data & information
+* Boolean logic
+* Flowcharts
 
-### Week 1: What is a Computer?
-- How computers work (CPU, Memory, Storage)
-- Binary numbers (0s and 1s)
-- How computers understand instructions
-- **Activity:** Convert your name to binary
+### Activities
 
-### Week 2: What is Programming?
-- What is an algorithm?
-- How humans communicate with computers
-- What programming languages are and why they exist
-- **Activity:** Write instructions to make a peanut butter sandwich (teaching algorithmic thinking)
+* Convert names to binary
+* Write step-by-step instructions
+* Create simple flowcharts
+* Organize information logically
 
-### Week 3: Logic & Problem Solving
-- Breaking problems into smaller pieces
-- If/Then/Else thinking (decision making)
-- True/False (Boolean) logic
-- **Activity:** Draw a flowchart for your morning routine
+### Goal
 
-### Week 4: Data & Information
-- What is data?
-- Types of data (numbers, text, true/false)
-- How computers store information
-- **Activity:** Design a system to organize your music playlist
+Students understand:
+
+* how computers work,
+* how computers think,
+* and how programmers solve problems.
 
 ---
 
-## **Phase 2: Programming Fundamentals (Weeks 5-12)**
-### *"Universal Concepts Across All Languages"*
+# PHASE 2 — PROGRAMMING FUNDAMENTALS
 
-### Week 5: Variables & Data Types
-- What is a variable? (Think of it as a labeled box)
-- Numbers, Text (strings), True/False (booleans)
-- **Sample in Python:**
-```python
-name = "Pelumi"
-age = 17
-is_student = True
-```
-- **Same concept in JavaScript:**
-```javascript
-let name = "Pelumi";
-let age = 17;
-let isStudent = true;
-```
-- **Key Lesson:** Same concept, different syntax
+# Week 2 — Variables & Data Types
 
-### Week 6: Conditions (Making Decisions)
-- If/Else statements
-- Comparison operators (>, <, ==)
-- **Sample in Python:**
-```python
-if age >= 18:
-    print("You can vote")
-else:
-    print("Too young to vote")
-```
-- **Same concept in Java:**
-```java
-if (age >= 18) {
-    System.out.println("You can vote");
-} else {
-    System.out.println("Too young to vote");
-}
-```
-- **Key Lesson:** Every language makes decisions the same way
+### Topics
 
-### Week 7: Loops (Repeating Things)
-- Why loops exist
-- For loops vs While loops
-- **Sample in Python:**
-```python
-for i in range(5):
-    print("Hello!")
-```
-- **Same in JavaScript:**
-```javascript
-for (let i = 0; i < 5; i++) {
-    console.log("Hello!");
-}
-```
-- **Key Lesson:** Loops save you from writing the same thing 1000 times
+* What variables are
+* Numbers
+* Text
+* True/False values
+* Storing information
 
-### Week 8: Functions (Reusable Instructions)
-- What is a function?
-- Input (parameters) and Output (return values)
-- Why we reuse code
-- **Sample in Python:**
-```python
-def greet(name):
-    return "Hello " + name
+### Mini Project
 
-print(greet("Pelumi"))
-```
-- **Same in JavaScript:**
-```javascript
-function greet(name) {
-    return "Hello " + name;
-}
-console.log(greet("Pelumi"));
-```
+Build:
 
-### Week 9: Data Structures (Organizing Information)
-- Lists/Arrays (ordered collection)
-- Dictionaries/Objects (key-value pairs)
-- When to use what
-- **Sample in Python:**
-```python
-# List
-students = ["Pelumi", "John", "Mary"]
+* age checker,
+* score tracker,
+* simple calculator.
 
-# Dictionary
-student = {
-    "name": "Pelumi",
-    "age": 17,
-    "grade": "A"
-}
-```
+### Goal
 
-### Week 10: Input & Output
-- Getting information from users
-- Displaying information
-- Reading and writing files
-- **Activity:** Build a simple quiz that accepts user answers
-
-### Week 11: Error Handling
-- What are errors/bugs?
-- Types of errors (syntax, logic, runtime)
-- How to handle errors gracefully
-- Debugging strategies
-- **Activity:** Find and fix 5 bugs in broken code
-
-### Week 12: Code Organization
-- Why clean code matters
-- Comments and documentation
-- Naming conventions
-- DRY principle (Don't Repeat Yourself)
-- **Activity:** Clean up messy code samples
+Students understand how programs store information.
 
 ---
 
-## **Phase 3: How Software is Built (Weeks 13-18)**
-### *"The Bigger Picture"*
+# Week 3 — Conditions & Decisions
 
-### Week 13: How the Internet Works
-- What happens when you visit a website
-- Client vs Server
-- HTTP requests and responses
-- APIs (how apps talk to each other)
-- **Activity:** Inspect a website using browser dev tools
+### Topics
 
-### Week 14: Databases
-- What is a database?
-- Structured vs Unstructured data
-- How apps store and retrieve data
-- Introduction to SQL thinking
-- **Activity:** Design a database for a school management system
+* If / Else
+* Comparison operators
+* Decision making
+* Boolean logic
 
-### Week 15: Version Control (Git)
-- Why version control exists
-- How Git works
-- Branches, commits, merging
-- **Hands-on:**
-```bash
-git init
-git add .
-git commit -m "My first commit"
-git push
-```
-- **Activity:** Create a GitHub account and push your first project
+### Mini Project
 
-### Week 16: Software Development Process
-- How software teams work
-- Agile methodology
-- Planning, building, testing, deploying
-- What a software engineer's day looks like
-- **Activity:** Plan a simple app from scratch using Agile
+Build:
 
-### Week 17: Testing
-- Why testing matters
-- Types of testing (unit, integration, end-to-end)
-- Writing your first test
-- **Key Lesson:** Good engineers test their code
+* password checker,
+* grading system,
+* weather suggestion app.
 
-### Week 18: Security Basics
-- Why security matters
-- Common vulnerabilities (never trust user input)
-- Passwords and encryption basics
-- **Activity:** Find security flaws in a sample application
+### Goal
+
+Students understand how programs make decisions.
 
 ---
 
-## **Phase 4: Choosing Your Path (Weeks 19-22)**
-### *"Where Do You Want to Go?"*
+# Week 4 — Loops & Repetition
 
-### Week 19: Frontend Development
-- What frontend engineers do
-- HTML, CSS, JavaScript overview
-- UI/UX basics
-- **Mini project:** Build a personal webpage
+### Topics
 
-### Week 20: Backend Development
-- What backend engineers do
-- Servers, APIs, databases
-- How data flows through an application
-- **Mini project:** Design a simple REST API on paper
+* Repeating instructions
+* For loops
+* While loops
+* Counters
 
-### Week 21: Mobile Development
-- Native vs Cross-platform apps
-- iOS vs Android overview
-- Flutter, React Native overview
-- **Activity:** Wireframe a mobile app idea
+### Mini Project
 
-### Week 22: Other Paths
-- Data Science & Machine Learning
-- DevOps & Cloud Engineering
-- Cybersecurity
-- Game Development
-- **Activity:** Research and present your chosen path
+Build:
+
+* multiplication table generator,
+* countdown timer,
+* number guessing game.
+
+### Goal
+
+Students understand automation and repetition.
 
 ---
 
-## **Phase 5: Build Something Real (Weeks 23-26)**
-### *"Your First Real Project"*
+# Week 5 — Functions & Reusable Code
 
-### Week 23: Project Planning
-- Choose a project idea
-- Define features and requirements
-- Design the database
-- Create wireframes
-- Choose a programming language based on the project
+### Topics
 
-### Week 24-25: Build the Project
-- Apply all learned fundamentals
-- Use Git for version control
-- Write clean, documented code
-- Handle errors properly
+* Functions
+* Inputs & outputs
+* Parameters
+* Return values
 
-### Week 26: Launch & Present
-- Deploy the project online
-- Write a README
-- Present to peers/family
-- Add to portfolio (GitHub)
+### Mini Project
 
----
+Build:
 
-## **Recommended Tools (Language-Agnostic)**
+* greeting generator,
+* calculator functions,
+* reusable game scoring system.
 
-| Tool | Purpose |
-|------|---------|
-| **Scratch** | Visual programming for beginners |
-| **GitHub** | Version control & portfolio |
-| **Figma** | UI/UX design |
-| **Draw.io** | Flowcharts & diagrams |
-| **Replit** | Browser-based coding (any language) |
-| **VS Code** | Code editor |
-| **Postman** | API testing |
+### Goal
+
+Students learn how large applications are organized.
 
 ---
 
-## **Milestone Projects**
+# PHASE 3 — BUILDING REAL THINGS
 
-| Phase | Project | Skills Used |
-|-------|---------|-------------|
-| Phase 1 | Flowchart of a real-world system | Logic, problem solving |
-| Phase 2 | Simple calculator (any language) | Variables, conditions, functions |
-| Phase 3 | Push a project to GitHub | Git, version control |
-| Phase 4 | Personal portfolio website | Frontend basics |
-| Phase 5 | Full working app | Everything combined |
+# Week 6 — Lists, Arrays & Data Organization
 
----
+### Topics
 
-## **Key Principles Throughout the Curriculum**
+* Lists
+* Arrays
+* Objects / Dictionaries
+* Organizing information
 
-```
-1. Think first, code second
-2. Every language shares the same fundamentals
-3. Google is your best friend (real engineers do this too!)
-4. Bugs are normal, debugging is a skill
-5. Clean code is better than clever code
-6. Build things, don't just watch tutorials
-7. Share your work, get feedback
-8. Never stop learning
-```
+### Mini Project
+
+Build:
+
+* contact list,
+* inventory system,
+* music playlist manager.
+
+### Goal
+
+Students learn how apps manage large amounts of information.
 
 ---
 
-## **Recommended Learning Order by Language (After Phase 2)**
+# Week 7 — User Input & Interaction
 
-```
-Interested in Web?        → JavaScript
-Interested in Data/AI?    → Python
-Interested in Mobile?     → Flutter (Dart) or Swift
-Interested in Enterprise? → Java or C#
-Interested in Games?      → C++ or C#
-Interested in Everything? → Python first, then branch out
-```
+### Topics
 
----
+* Receiving user input
+* Displaying output
+* Interactive applications
 
-## **Assessment Checkpoints**
+### Mini Project
 
-| Checkpoint | What to Evaluate |
-|-----------|-----------------|
-| End of Phase 1 | Can the teen explain how computers work? |
-| End of Phase 2 | Can they write basic logic in any language? |
-| End of Phase 3 | Do they understand how apps are built? |
-| End of Phase 4 | Have they chosen a path? |
-| End of Phase 5 | Do they have a working project? |
+Build:
+
+* quiz game,
+* chatbot,
+* interactive calculator.
+
+### Goal
+
+Students create applications users can interact with.
 
 ---
 
-This curriculum ensures the teen understands **how to think like an engineer** before worrying about which language to learn. The language becomes just a tool, not the focus. 🚀
+# Week 8 — Debugging & Problem Solving
+
+### Topics
+
+* Bugs
+* Syntax errors
+* Logic errors
+* Debugging techniques
+
+### Mini Project
+
+Fix:
+
+* broken applications,
+* buggy games,
+* incomplete programs.
+
+### Goal
+
+Students understand that debugging is part of software engineering.
+
+---
+
+# PHASE 4 — CHOOSING A PATH
+
+# Week 9 — Introduction to Development Paths
+
+### Topics
+
+Introduction to:
+
+* Web Development
+* Mobile Development
+* Game Development
+* AI & Data Science
+* Cybersecurity
+
+### Activities
+
+Students explore:
+
+* tools,
+* technologies,
+* beginner workflows.
+
+### Goal
+
+Students choose what interests them most.
+
+---
+
+# Week 10 — Beginner Path Projects
+
+## Students Choose ONE Path
+
+---
+
+## Path 1 — Web Development
+
+### Build:
+
+* personal website,
+* portfolio page,
+* mini blog.
+
+### Learn:
+
+* HTML
+* CSS
+* JavaScript basics
+
+---
+
+## Path 2 — Mobile Development
+
+### Build:
+
+* simple mobile UI,
+* calculator app,
+* to-do app.
+
+### Learn:
+
+* Flutter basics
+* App layouts
+* Navigation
+
+---
+
+## Path 3 — Game Development
+
+### Build:
+
+* simple 2D game,
+* character movement,
+* score system.
+
+### Learn:
+
+* game loops,
+* player controls,
+* basic game logic.
+
+---
+
+## Path 4 — AI & Automation
+
+### Build:
+
+* simple chatbot,
+* recommendation system,
+* smart response app.
+
+### Learn:
+
+* Python basics
+* AI concepts
+* Automation thinking
+
+---
+
+# PHASE 5 — FINAL APPLICATION
+
+# Week 11 — Build Your First Real Application
+
+### Students Begin Final Project
+
+Examples:
+
+* calculator app,
+* quiz application,
+* simple game,
+* portfolio website,
+* task manager,
+* chatbot.
+
+### Focus
+
+* planning,
+* writing code,
+* debugging,
+* organizing features.
+
+### Goal
+
+Students apply everything learned so far.
+
+---
+
+# Week 12 — Complete & Present Project
+
+### Topics
+
+* Finishing features
+* Fixing bugs
+* Improving design
+* Presenting projects
+
+### Final Deliverables
+
+Students should:
+
+* demonstrate their app,
+* explain how it works,
+* describe challenges faced,
+* and understand the logic behind their application.
+
+---
+
+# Recommended Teaching Style
+
+For 12-year-olds:
+
+* avoid long theory sessions,
+* build something every week,
+* use visuals often,
+* keep lessons interactive,
+* celebrate small wins quickly.
+
+---
+
+# Best Beginner Language Recommendation
+
+Since the goal is flexibility later:
+
+## Recommended Starting Language:
+
+### Python
+
+Why?
+
+* simple syntax,
+* beginner friendly,
+* works for AI,
+* works for automation,
+* good for teaching logic.
+
+Then branch later into:
+
+* JavaScript → web,
+* Flutter → mobile,
+* C# → games,
+* AI tools → machine learning.
+
+---
+
+# End Result After 12 Weeks
+
+By the end of the curriculum, students should be able to:
+
+* think logically,
+* understand programming fundamentals,
+* debug simple applications,
+* understand software structure,
+* and build a beginner-level application in their chosen path.
+
+Most importantly:
+they should stop seeing programming as “magic” and start seeing it as something they can actually create with.
