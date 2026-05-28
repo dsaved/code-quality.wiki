@@ -390,6 +390,3 @@ By the end of the curriculum, students should be able to:
 * debug simple applications,
 * understand software structure,
 * and build a beginner-level application in their chosen path.
-
-Most importantly:
-they should stop seeing programming as “magic” and start seeing it as something they can actually create with.
