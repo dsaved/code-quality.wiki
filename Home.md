@@ -2,8 +2,6 @@
 
 ## Week 1 — How Computers Think
 
-*(Merged Week 1–4)*
-
 ### Topics
 
 * What is a computer?
