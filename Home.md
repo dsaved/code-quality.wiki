@@ -344,18 +344,6 @@ Students should:
 
 ---
 
-# Recommended Teaching Style
-
-For 12-year-olds:
-
-* avoid long theory sessions,
-* build something every week,
-* use visuals often,
-* keep lessons interactive,
-* celebrate small wins quickly.
-
----
-
 # Best Beginner Language Recommendation
 
 Since the goal is flexibility later:
